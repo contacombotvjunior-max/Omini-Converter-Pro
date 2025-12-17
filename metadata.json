@@ -1,0 +1,7 @@
+{
+  "name": "OmniConvert Pro",
+  "description": "A sophisticated, high-performance file conversion suite inspired by Convertio. Supports multiple formats with a modern, responsive interface and AI-powered format suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
